@@ -1,0 +1,68 @@
+[
+  {
+    "artist": "Fela Kuti",
+    "albums": [
+      {
+        "title": "Zombie",
+        "year": 1977,
+        "songs": [
+          {
+            "title": "Zombie",
+            "duration": "12:26"
+          },
+          {
+            "title": "Mister Follow Follow",
+            "duration": "12:57"
+          }
+        ]
+      },
+      {
+        "title": "Expensive Shit",
+        "year": 1975,
+        "songs": [
+          {
+            "title": "Expensive Shit",
+            "duration": "13:13"
+          },
+          {
+            "title": "Water No Get Enemy",
+            "duration": "9:50"
+          }
+        ]
+      }
+    ],
+    "genre": "Afrobeat",
+    "country_of_origin": "Nigeria",
+    "fun_facts": [
+      "Fela Kuti was a multi-instrumentalist, musician, composer, and pioneer of the Afrobeat music genre.",
+      "He was also a human rights activist and political maverick."
+    ],
+    "licensing_disclaimer": "The metadata in this library is sourced from Discogs and its community of contributors. VibeTribe does not claim ownership of this data and provides it for informational purposes only. No audio files are stored or distributed by VibeTribe."
+  },
+  {
+    "artist": "King Sunny Adé",
+    "albums": [
+      {
+        "title": "Juju Music",
+        "year": 1982,
+        "songs": [
+          {
+            "title": "Ja Funmi",
+            "duration": "7:20"
+          },
+          {
+            "title": "Eje Nlo Gba Ara Mi",
+            "duration": "7:00"
+          }
+        ]
+      }
+    ],
+    "genre": "Jùjú",
+    "country_of_origin": "Nigeria",
+    "fun_facts": [
+      "King Sunny Adé is a Nigerian singer-songwriter and multi-instrumentalist in the Yoruba Jùjú genre.",
+      "He is one of the first African pop musicians to gain international success."
+    ],
+    "licensing_disclaimer": "The metadata in this library is sourced from Discogs and its community of contributors. VibeTribe does not claim ownership of this data and provides it for informational purposes only. No audio files are stored or distributed by VibeTribe."
+  }
+]
